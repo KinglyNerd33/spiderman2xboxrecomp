@@ -1,0 +1,19 @@
+ 
+# Game files - do not share
+game_files/
+content/
+App/
+
+# Build output
+build/
+
+# Misc output logs
+out*.txt
+stderr.txt
+stdout.txt
+xbox_kernel.log
+build_errors.txt
+
+# Python cache
+__pycache__/
+*.pyc

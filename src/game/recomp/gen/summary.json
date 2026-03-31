@@ -1,0 +1,28 @@
+{
+  "total": 15521,
+  "translated": 15346,
+  "failed": 175,
+  "total_lines": 1088579,
+  "files": [
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_funcs.h",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0000.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0001.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0002.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0003.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0004.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0005.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0006.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0007.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0008.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0009.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0010.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0011.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0012.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0013.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0014.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_0015.c",
+    "C:\\Users\\joeym\\xboxrecomp\\src\\game\\recomp\\gen\\recomp_dispatch.c"
+  ],
+  "num_chunks": 16,
+  "chunk_size": 1000
+}
